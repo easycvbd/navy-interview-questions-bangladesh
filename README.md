@@ -1,52 +1,40 @@
-# ⚓ Navy Interview Questions Bangladesh | নৌবাহিনী ইন্টারভিউ প্রশ্ন
+# Navy Interview Questions Bangladesh — নৌবাহিনী ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+বাংলাদেশ নৌবাহিনীর ভাইভায় **মুক্তিযুদ্ধ, সমুদ্রসীমা, বঙ্গোপসাগর** আর দীর্ঘ সময় সাগরে থাকার প্রস্তুতি থেকে প্রশ্ন আসে। এই পেজে **Bangladesh Navy viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Navy Interview Questions Bangladesh** by **Easy CV BD** helps Bangladesh Navy candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ navy প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/navy-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**নৌবাহিনী ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড বাংলাদেশ নৌবাহিনীর প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to join the Bangladesh Navy?
+3. What is the main duty of the Navy?
+4. Can you swim and stay at sea for long periods?
+5. What do you know about the Bay of Bengal?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| ⚓ Live Navy Interview Questions | https://easycvbd.com/interview-question-generator/navy-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **সমুদ্রসীমা ও বঙ্গোপসাগর** — সমুদ্রসীমা, বন্দর ও নৌঘাঁটির মৌলিক তথ্য
+- **মুক্তিযুদ্ধ ও নৌবাহিনীর ইতিহাস** — অপারেশন জ্যাকপটসহ গুরুত্বপূর্ণ ঘটনা
+- **নিজের জেলা** — জেলার ইতিহাস, বিখ্যাত স্থান ও মুক্তিযুদ্ধের ঘটনা
+- **সাম্প্রতিক বিষয়** — দেশের ও প্রতিরক্ষা খাতের হালনাগাদ খবর
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to join the Bangladesh Navy? | কেন বাংলাদেশ নৌবাহিনীতে যোগ দিতে চান? |
-| 3 | What is the main duty of the Navy? | নৌবাহিনীর প্রধান দায়িত্ব কী? |
-| 4 | Can you swim and stay at sea for long periods? | সাঁতার জানেন কি এবং দীর্ঘ সময় সাগরে থাকতে পারবেন কি? |
-| 5 | What do you know about the Bay of Bengal? | বঙ্গোপসাগর সম্পর্কে কী জানেন? |
+- মুক্তিযুদ্ধ, সমুদ্রসীমা ও সাম্প্রতিক বিষয় রিভিশন দিন
+- পরিপাটি চুল ও আনুষ্ঠানিক পোশাকে যান, সব মূল সার্টিফিকেট সঙ্গে নিন
+- সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise liberation war, sea boundary, and current affairs. | মুক্তিযুদ্ধ, সমুদ্রসীমা ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Keep a neat haircut and formal dress. | পরিপাটি চুল ও আনুষ্ঠানিক পোশাক রাখুন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ navy category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-navy interview questions bangladesh, bangladesh navy viva, navy job interview bd, নৌবাহিনী ইন্টারভিউ প্রশ্ন, নেভি ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — navy interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
